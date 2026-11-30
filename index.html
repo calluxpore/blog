@@ -86,7 +86,7 @@ title: Home
       {% if post.image %}
       {% assign thumb_name = post.image | split: '/' | last | split: '.' | first | append: '.webp' %}
       {% assign thumb = site.static_files | where: "name", thumb_name | first %}
-      <img class="post-item-cover" src="{% if thumb %}{{ thumb.path | relative_url }}{% else %}{{ post.image | relative_url }}{% endif %}" width="400" height="400" loading="lazy" decoding="async" alt="">
+      <div class="post-item-thumb"><img class="post-item-cover" src="{% if thumb %}{{ thumb.path | relative_url }}{% else %}{{ post.image | relative_url }}{% endif %}" width="400" height="400" loading="lazy" decoding="async" alt=""></div>
       {% endif %}
       <div class="post-item-body">
         <h3 class="post-item-title"><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>

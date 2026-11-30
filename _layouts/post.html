@@ -229,7 +229,7 @@ layout: default
         {% if related_post %}
         <li data-r>
           <a class="related-card" href="{{ related_post.url | relative_url }}">
-            {% if related_post.image %}<img src="{{ related_post.image | relative_url }}" {% if related_post.image_width %}width="{{ related_post.image_width }}" height="{{ related_post.image_height }}"{% endif %} loading="lazy" decoding="async" alt="">{% endif %}
+            {% if related_post.image %}<span class="related-card-thumb"><img src="{{ related_post.image | relative_url }}" {% if related_post.image_width %}width="{{ related_post.image_width }}" height="{{ related_post.image_height }}"{% endif %} loading="lazy" decoding="async" alt=""></span>{% endif %}
             <span class="related-card-title">{{ related_post.title | escape }}</span>
             <span class="related-card-meta">{{ related_post.date | date: "%b %-d, %Y" }}</span>
           </a>

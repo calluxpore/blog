@@ -27,8 +27,12 @@
   </script>
 
   <!-- Fonts: self-hosted from /_fonts, preloaded so text renders without a swap flash -->
-  <link rel="preload" href="{{ '/_fonts/BigShoulders-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="{{ '/_fonts/PublicSans-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="{{ '/_fonts/Atkinson-Hyperlegible-Regular-102.ttf' | relative_url }}" as="font" type="font/ttf" crossorigin>
+  {% if page.url == '/' %}<link rel="preload" href="{{ '/_fonts/MonoLisa-Bold.ttf' | relative_url }}" as="font" type="font/ttf" crossorigin>{% endif %}
+  <!-- Inter Tight (the UI face) is a hosted Google face -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;700&display=swap">
 
   {% if page.url == '/' %}<link rel="preload" href="{{ '/assets/images/hero-doorway.jpg' | relative_url }}" as="image" fetchpriority="high">{% endif %}
 
